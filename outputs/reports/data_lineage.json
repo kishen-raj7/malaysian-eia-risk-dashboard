@@ -1,0 +1,31 @@
+[
+    {
+        "dataset": "air_pollution",
+        "source": "data.gov.my",
+        "description": "Monthly air pollution concentration by pollutant",
+        "url": "https://storage.data.gov.my/environment/air_pollution.parquet",
+        "rows": 432,
+        "columns": [
+            "date",
+            "pollutant",
+            "concentration"
+        ],
+        "downloaded_at": "2026-06-14T13:50:51.047496"
+    },
+    {
+        "dataset": "water_pollution_basin",
+        "source": "data.gov.my",
+        "description": "River basin pollution monitoring by pollution indicator and status",
+        "url": "https://storage.data.gov.my/environment/water_pollution_basin.parquet",
+        "rows": 198,
+        "columns": [
+            "date",
+            "basins_monitored",
+            "measure",
+            "status",
+            "n_basins",
+            "proportion"
+        ],
+        "downloaded_at": "2026-06-14T13:50:51.211676"
+    }
+]

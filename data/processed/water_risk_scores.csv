@@ -1,0 +1,4 @@
+measure,avg_risk_score,total_basins,avg_proportion,risk_tier
+bod5,50.0,144,33.333333333333336,Medium
+nh3n,50.0,144,33.333333333333336,Medium
+ss,50.0,144,33.333333333333336,Medium

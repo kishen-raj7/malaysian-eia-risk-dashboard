@@ -1,0 +1,48 @@
+{
+    "generated_at": "2026-06-14T13:50:52.256325",
+    "project": "Malaysian EIA Risk Intelligence Dashboard",
+    "datasets": {
+        "air_pollution": {
+            "completeness": {
+                "total_rows": 432,
+                "total_columns": 6,
+                "missing_cells": 22,
+                "completeness_percent": 99.15,
+                "missing_values_by_column": {
+                    "date": 0,
+                    "pollutant": 0,
+                    "concentration": 22,
+                    "year": 0,
+                    "month": 0,
+                    "missing_concentration_flag": 0
+                }
+            },
+            "freshness": {
+                "latest_date": "2022-12-01",
+                "freshness_status": "Dataset loaded successfully"
+            }
+        },
+        "water_pollution_basin": {
+            "completeness": {
+                "total_rows": 198,
+                "total_columns": 8,
+                "missing_cells": 0,
+                "completeness_percent": 100.0,
+                "missing_values_by_column": {
+                    "date": 0,
+                    "basins_monitored": 0,
+                    "measure": 0,
+                    "status": 0,
+                    "n_basins": 0,
+                    "proportion": 0,
+                    "year": 0,
+                    "missing_value_flag": 0
+                }
+            },
+            "freshness": {
+                "latest_date": "2021-01-01",
+                "freshness_status": "Dataset loaded successfully"
+            }
+        }
+    }
+}
